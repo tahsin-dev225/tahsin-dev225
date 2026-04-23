@@ -1,128 +1,149 @@
-# Hi 👋, I'm Tasin Ahmed
+<div align="center">
 
-🚀 MERN Stack Developer  
-📍 Bangladesh  
-📧 ahmedtasin225@gmail.com  
-📞 +8801331224641  
+```
+████████╗ █████╗ ███████╗██╗███╗   ██╗
+╚══██╔══╝██╔══██╗██╔════╝██║████╗  ██║
+   ██║   ███████║███████╗██║██╔██╗ ██║
+   ██║   ██╔══██║╚════██║██║██║╚██╗██║
+   ██║   ██║  ██║███████║██║██║ ╚████║
+   ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝╚═╝  ╚═══╝
+```
+
+# Hey there, I'm **Tasin Ahmed** 👋
+
+*Full-Stack Developer · Bangladesh 🇧🇩*
+
+[![Email](https://img.shields.io/badge/ahmedtasin225%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ahmedtasin225@gmail.com)
+[![GitHub](https://img.shields.io/badge/@tahsin--dev225-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/tahsin-dev225)
+[![Phone](https://img.shields.io/badge/+880--1331224641-25D366?style=flat-square&logo=whatsapp&logoColor=white)](tel:+8801331224641)
+
+</div>
 
 ---
 
 ## 🧑‍💻 About Me
 
-Hi, I’m Tasin — a passionate Full-Stack Web Developer skilled in Next.js, TypeScript, Express, Prisma, and PostgreSQL.  
+> *Building modern, scalable web applications — one component at a time.*
 
-I focus on building modern, scalable applications, efficient backend systems, and reusable components.  
-Always exploring new technologies and advanced design patterns.
+I'm a passionate **Full-Stack Developer** focused on crafting clean, efficient, and production-ready software. I specialize in the **Next.js + TypeScript + Express + PostgreSQL** stack and love exploring new technologies, advanced design patterns, and developer experience improvements.
 
----
-
-## 🛠️ Skills
-
-### 🚀 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript)
-![Tailwind](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css)
-
-- React, Next.js, TypeScript  
-- Tailwind CSS, Framer Motion  
-- Material UI, Shadcn UI, Ant Design  
+- 🔭 Currently building full-stack platforms with **Next.js** and **Prisma**
+- 🌱 Deep-diving into **system design**, **auth patterns**, and **payment workflows**
+- 💡 Passionate about **reusable component architecture** and **scalable backend systems**
+- 🎓 Studying **Political Science** at Bikrampur Adarshaw University *(2024 – Present)*
 
 ---
 
-### ⚙️ Backend
-![Node](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-![Postgres](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
+## 🛠️ Tech Stack
 
-- Node.js, Express.js  
-- Prisma, PostgreSQL  
-- MongoDB, Mongoose  
-- Zod, JWT  
+### 🖥️ Frontend
 
----
+| Technology | Proficiency |
+|---|---|
+| React · Next.js | ████████████ Expert |
+| TypeScript | ██████████░░ Advanced |
+| Tailwind CSS | ████████████ Expert |
+| Framer Motion | ███████░░░░░ Comfortable |
+| Shadcn UI · MUI · Ant Design | ████████████ Expert |
 
-### 🧰 Tools & Tech
-- Redux Toolkit (RTK Query)  
-- GitHub, Firebase  
-- REST APIs, Figma  
-- Vercel, Postman  
+### ⚙️ Backend & Database
 
----
+| Technology | Proficiency |
+|---|---|
+| Node.js · Express.js | ████████████ Expert |
+| Prisma · PostgreSQL | ██████████░░ Advanced |
+| MongoDB · Mongoose | ████████░░░░ Proficient |
+| Zod · JWT · Better Auth | ██████████░░ Advanced |
 
-## 🚀 Projects
+### 🧰 Tools & Platforms
 
-### 🎯 Planora – Event Management Platform
-🔗 Live | Client Repo | Server Repo  
-
-Planora is a full-stack event management platform built with modern technologies.
-
-✨ Features:
-- Event search, filtering & pagination  
-- Review & rating system  
-- Role-based dashboards (Admin & User)  
-- Secure authentication (Better Auth)  
-- Payment & approval workflow system  
-
-🛠️ Tech Stack:
-Next.js, TypeScript, Redux, Express, Prisma, PostgreSQL, Zod, Stripe, Shadcn
+```
+Redux Toolkit (RTK Query)    GitHub · Git           Firebase
+REST APIs                    Figma                  Postman
+Vercel                       Stripe                 Docker (learning)
+```
 
 ---
 
-### 🛒 Shoply – E-Commerce Platform
-🔗 https://planora-frontend-nu.vercel.app | https://github.com/tahsin-dev225/planora-frontend | https://github.com/tahsin-dev225/planora-backend  
+## 🚀 Featured Projects
 
-Shoply is a full-stack e-commerce platform built with MERN stack.
+### 🎯 Planora — Event Management Platform
 
-✨ Features:
-- Role-based dashboards  
-- Order tracking & inventory system  
-- Product, user & review management  
-- Secure APIs & authentication  
+> **Next.js · TypeScript · Redux · Express · Prisma · PostgreSQL · Stripe · Shadcn**
 
-🛠️ Tech Stack:
-Next.js, Tailwind CSS, Redux, Express, MongoDB, Mongoose, Zod, JWT
+A comprehensive full-stack event management platform designed for seamless event discovery and administration.
+
+**✨ Key Features:**
+- 🔍 Advanced event search with filtering & pagination
+- ⭐ Review & rating system for event feedback
+- 🔐 Role-based dashboards for Admins & Users
+- 💳 Stripe payment & approval workflow integration
+- 🛡️ Secure authentication via **Better Auth**
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://planora-frontend-nu.vercel.app)
+[![Frontend Repo](https://img.shields.io/badge/Frontend-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tahsin-dev225/planora-frontend)
+[![Backend Repo](https://img.shields.io/badge/Backend-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tahsin-dev225/planora-backend)
+
+---
+
+### 🛒 Shoply — E-Commerce Platform
+
+> **Next.js · Tailwind CSS · Redux · Express · MongoDB · Mongoose · Zod · JWT**
+
+A feature-rich full-stack e-commerce platform built on the MERN stack with a clean, modern UI.
+
+**✨ Key Features:**
+- 📊 Role-based Admin & User dashboards
+- 📦 Real-time order tracking & inventory management
+- 🧾 Complete product, user & review management system
+- 🔒 Secure API layer with JWT authentication
 
 ---
 
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=tahsin-dev225&show_icons=true&theme=radical)
+<div align="center">
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tahsin-dev225&layout=compact&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tahsin-dev225&show_icons=true&theme=tokyonight&border_radius=12&hide_border=false&count_private=true)
 
----
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tahsin-dev225&layout=compact&theme=tokyonight&border_radius=12&hide_border=false)
 
-## 🔥 Streak Stats
+![GitHub Streak](https://streak-stats.demolab.com/?user=tahsin-dev225&theme=tokyonight&border_radius=12&hide_border=false)
 
-![Streak](https://streak-stats.demolab.com/?user=tahsin-dev225&theme=radical)
+</div>
 
 ---
 
 ## 🎓 Education
 
-**Bikrampur Adarshaw University**  
-Bachelor of Social Science in Political Science  
-📅 2024 — Present  
+**🏛️ Bikrampur Adarshaw University**
+*Bachelor of Social Science — Political Science*
+📅 2024 – Present
 
 ---
 
 ## 🌐 Languages
 
-- Bangla — Native  
-- English — Basic  
-- Hindi — Conversational  
+| Language | Level |
+|---|---|
+| 🇧🇩 Bangla | Native |
+| 🇬🇧 English | Basic |
+| 🇮🇳 Hindi | Conversational |
 
 ---
 
-## 📫 Connect With Me
+## 📬 Get In Touch
 
-- 💼 LinkedIn: [tasin57](https://www.linkedin.com/in/tasin57)
-- 🌐 Portfolio: [tasinahmed-dev.vercel.app](https://tasinahmed-dev.vercel.app/)
-- 🧑‍💻 GitHub: [tahsin-dev225](https://github.com/tahsin-dev225) 
+<div align="center">
+
+I'm always open to exciting projects and collaboration opportunities!
+
+**📧 [ahmedtasin225@gmail.com](mailto:ahmedtasin225@gmail.com)**  · **📞 [+880 1331-224641](tel:+8801331224641)**
 
 ---
 
-## ⚡ Fun Fact
+*"First, solve the problem. Then, write the code."*
 
-💡 I love turning ideas into real-world applications 🚀
+![Profile views](https://komarev.com/ghpvc/?username=tahsin-dev225&color=6c3eff&style=flat-square&label=Profile+Views)
+
+</div>
