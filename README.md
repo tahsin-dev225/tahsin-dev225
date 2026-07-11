@@ -122,14 +122,6 @@ A feature-rich full-stack e-commerce platform built on the MERN stack with a cle
 
 ---
 
-## 🌐 Languages
-
-| Language | Level |
-|---|---|
-| 🇧🇩 Bangla | Native |
-| 🇬🇧 English | Basic |
-| 🇮🇳 Hindi | Conversational |
-
 ---
 
 ## 📬 Get In Touch
