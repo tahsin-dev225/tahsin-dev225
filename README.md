@@ -122,8 +122,6 @@ A feature-rich full-stack e-commerce platform built on the MERN stack with a cle
 
 ---
 
----
-
 ## 📬 Get In Touch
 
 <div align="center">
