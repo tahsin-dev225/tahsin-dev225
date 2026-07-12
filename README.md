@@ -9,7 +9,7 @@
    ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝╚═╝  ╚═══╝
 ```
 
-# Hey there, I'm **Tasin Ahmed** 👋
+# Hey there, I'm **Tasin Ahmed** 
 
 *Full-Stack Developer · Bangladesh 🇧🇩*
 
